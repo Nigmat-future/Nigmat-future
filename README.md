@@ -1,38 +1,17 @@
-<a href="https://nigmat-future.github.io/Nigmat-future/" title="Play After Hours">
+<p><a href="https://nigmat-future.github.io/Nigmat-future/" title="Play After Hours">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/london.png">
     <img width="100%" src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/london.svg" alt="Play After Hours — a little cloud reads by lamplight overlooking the Thames.">
   </picture>
-</a>
+</a></p>
 
-**Hi, I’m Nigmat.** Most of my projects start with a question.
+**Hi, I’m Nigmat.** Most of my projects start with a question. Pick one.
 
-[<img src="assets/helix.png" width="24" height="24" align="absmiddle" alt="Animate Concepts source">](https://github.com/Nigmat-future/animate-concepts) &nbsp; How do distant sites on DNA meet? **[Watch a loop form](https://nigmat-future.github.io/animate-concepts/skills/animate-concepts/assets/#cohesin)**
+<p><a href="https://nigmat-future.github.io/sci-vector/" title="Try Sci Vector in your browser"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/sci-vector-still.webp"><img src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/sci-vector.webp" width="100%" align="top" alt="Can I change one receptor without redrawing the figure? Eleven Sci Vector illustrations, from a kidney to a synapse, open to show what is inside."></picture></a><a href="https://nigmat-future.github.io/animate-concepts/skills/animate-concepts/assets/#cohesin" title="Watch a loop form"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/animate-concepts-still.svg"><img src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/animate-concepts.svg" width="50%" align="top" alt="How do distant sites on DNA meet? Cohesin draws the strand into a loop until two marked sites sit side by side."></picture></a><a href="https://github.com/Nigmat-future/BioDrop" title="See how BioDrop checks a result"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/biodrop-still.svg"><img src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/biodrop.svg" width="50%" align="top" alt="Would your result survive a different analyst? BioDrop reruns one finding 32 ways in eight blood cell types and shows where it holds."></picture></a><a href="https://github.com/Nigmat-future/20260426-circuit-icb-pan-cancer-immune-checkpoint-blockade-resistance-cell-state-atlas/tree/master/revision_2026-12" title="See the CIRCUIT-ICB results"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/circuit-icb-still.svg"><img src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/circuit-icb.svg" width="50%" align="top" alt="Did two melanoma signatures hold up in 191 new patients? 191 dots spell the first score, 0.729, then drift apart. Neither signature replicated."></picture></a><a href="https://nigmat-future.github.io/Nigmat-future/" title="Play After Hours"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/after-hours-still.svg"><img src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/main/assets/cards/after-hours.svg" width="50%" align="top" alt="Can you light up London in 30 seconds? A pixel cloud in glasses catches falling stars above the Thames."></picture></a></p>
 
-[<img src="assets/editor.png" width="24" height="24" align="absmiddle" alt="Sci Vector source">](https://github.com/Nigmat-future/sci-vector) &nbsp; Can I change one receptor without redrawing the figure? **[Try Sci Vector](https://nigmat-future.github.io/sci-vector/)**
-
-[<img src="assets/scope.png" width="24" height="24" align="absmiddle" alt="CIRCUIT-ICB">](https://nigmat-future.github.io/#/research/circuit-icb) &nbsp; Did two melanoma signatures hold up in 191 new patients? **[See the results](https://github.com/Nigmat-future/20260426-circuit-icb-pan-cancer-immune-checkpoint-blockade-resistance-cell-state-atlas/tree/master/revision_2026-12)**
-
-[<img src="docs/assets/cloud.png" width="24" height="18" align="absmiddle" alt="After Hours">](https://nigmat-future.github.io/Nigmat-future/) &nbsp; Can you light up London in 30 seconds? **[Play After Hours](https://nigmat-future.github.io/Nigmat-future/)**
-
-[Research profile](https://nigmat-future.github.io/#/profile) &nbsp;·&nbsp; [Publications](https://nigmat-future.github.io/#/publications) &nbsp;·&nbsp; [Repositories](https://github.com/Nigmat-future?tab=repositories)
-
-<details>
-<summary>Source code and benchmarks</summary>
-
-- **[Sci Vector](https://github.com/Nigmat-future/sci-vector)** turns scientific illustrations into editable PowerPoint shapes.
-- **[Animate Concepts](https://github.com/Nigmat-future/animate-concepts)** lets you pause and explore animations, from DNA loops to [the distribution of primes](https://nigmat-future.github.io/animate-concepts/riemann/).
-- **[BioAgent](https://github.com/Nigmat-future/Bioagent)** records the inputs, code and intermediate results of a bioinformatics analysis.
-- **[neurocalib-bench](https://github.com/Nigmat-future/neurocalib-bench)** tests how well neural decoders adapt to a new recording day with just 15 seconds of calibration data.
-
-</details>
-
-<details>
-<summary>Feed the contribution snake</summary>
+[Research profile](https://nigmat-future.github.io/#/profile) &nbsp;·&nbsp; [Publications](https://nigmat-future.github.io/#/publications) &nbsp;·&nbsp; Source code for [Sci Vector](https://github.com/Nigmat-future/sci-vector), [Animate Concepts](https://github.com/Nigmat-future/animate-concepts), [BioDrop](https://github.com/Nigmat-future/BioDrop), [CIRCUIT-ICB](https://github.com/Nigmat-future/20260426-circuit-icb-pan-cancer-immune-checkpoint-blockade-resistance-cell-state-atlas), [BioAgent](https://github.com/Nigmat-future/Bioagent) and [neurocalib-bench](https://github.com/Nigmat-future/neurocalib-bench)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/output/github-snake-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/Nigmat-future/Nigmat-future/output/github-snake.svg" alt="A pixel snake eats the squares on my GitHub contribution graph.">
 </picture>
-
-</details>
